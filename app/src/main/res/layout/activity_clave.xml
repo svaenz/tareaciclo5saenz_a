@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/Default"
+    tools:context=".ClaveActivity">
+
+    <ImageView
+        android:id="@+id/logoApp"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_marginTop="32dp"
+        android:src="@drawable/yapelogo"
+        android:contentDescription="@string/app_name"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/frame_clave"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintVertical_chainStyle="packed"
+        android:adjustViewBounds="true"
+        android:scaleType="fitCenter" />
+
+    <LinearLayout
+        android:id="@+id/frame_clave"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="32dp"
+        android:background="@drawable/frame_border"
+        android:orientation="vertical"
+        android:padding="24dp"
+
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteX="32dp"
+        tools:layout_editor_absoluteY="302dp">
+
+        <!-- Texto dentro del cuadro -->
+        <TextView
+            android:id="@+id/tvTitulo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="20dp"
+            android:text="Ingresa tu clave"
+            android:textColor="@color/Default"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <GridLayout
+            android:id="@+id/gridTeclado"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="24dp"
+            android:alignmentMode="alignMargins"
+            android:columnCount="3"
+            android:rowCount="4"
+            android:rowOrderPreserved="false"
+            android:useDefaultMargins="true">
+
+            <Button style="@style/BotonClave" android:text="1"/>
+            <Button style="@style/BotonClave" android:text="2" />
+            <Button style="@style/BotonClave" android:text="3" />
+            <Button style="@style/BotonClave" android:text="4" />
+            <Button style="@style/BotonClave" android:text="5" />
+            <Button style="@style/BotonClave" android:text="6" />
+            <Button style="@style/BotonClave" android:text="7" />
+            <Button style="@style/BotonClave" android:text="8" />
+            <Button style="@style/BotonClave" android:text="9" />
+            <Button style="@style/BotonClave" android:text="0" />
+
+        </GridLayout>
+
+        <TextView
+            android:id="@+id/tvOlvido"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:text="¿OLVIDASTE TU CLAVE?"
+            android:textColor="@color/Default_Second"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
